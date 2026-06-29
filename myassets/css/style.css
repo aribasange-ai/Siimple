@@ -1,0 +1,25 @@
+.card{
+    padding-right:0px ;
+    padding-left: 0px;
+
+}
+.carousel-item img{
+    height: 500px;
+    object-fit: cover;
+}
+
+.card img{
+    height: 250px;
+    object-fit: cover;
+}
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+#comparison {
+    padding-bottom: 120px;
+}
